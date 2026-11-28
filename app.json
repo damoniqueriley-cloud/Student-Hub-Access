@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "ECC Student Success Hub",
+    "slug": "ecc-student-success-hub",
+    "version": "1.0.0",
+    "description": "College announcements, academic task planning and app settings for Excelsior Community College students.",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.eccstudenthub.successhub"
+    },
+    "android": {
+      "package": "com.eccstudenthub.successhub",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0B3C7A"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 220,
+          "backgroundColor": "#0B3C7A"
+        }
+      ]
+    ]
+  }
+}
